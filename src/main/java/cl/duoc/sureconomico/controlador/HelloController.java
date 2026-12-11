@@ -1,4 +1,4 @@
-package cl.duoc.sureconomico;
+package cl.duoc.sureconomico.controlador;
 
 import javafx.fxml.FXML;
 import javafx.scene.control.Label;
@@ -11,4 +11,6 @@ public class HelloController {
     protected void onHelloButtonClick() {
         welcomeText.setText("Welcome to JavaFX Application!");
     }
+
+
 }
